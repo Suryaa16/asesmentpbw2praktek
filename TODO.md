@@ -1,0 +1,22 @@
+-   [x] Create migration for rooms table
+-   [x] Create Room model
+-   [x] Create RoomController with resource methods
+-   [x] Update routes/web.php for resource route
+-   [x] Edit resources/views/kamar/index.blade.php for list table
+-   [x] Edit resources/views/kamar/create.blade.php for room form
+-   [x] Create resources/views/kamar/edit.blade.php
+-   [x] Run php artisan migrate
+-   [x] Run php artisan storage:link
+-   [x] Update dashboard.blade.php to add room management card
+-   [x] Update kamar/index.blade.php to use x-app-layout and Tailwind CSS
+-   [x] Update kamar/create.blade.php to use x-app-layout and Tailwind CSS
+-   [x] Update kamar/edit.blade.php to use x-app-layout and Tailwind CSS
+-   [x] Add navigation links for Manajemen Kamar and Manajemen Pemesanan in navbar
+-   [x] Update dashboard to link Manajemen Pemesanan to bookings.index
+-   [x] Remove dashboard content as requested
+-   [x] Fix BookingController middleware error by removing middleware call
+-   [x] Replace authorize() calls with simple authorization checks
+-   [x] Create missing booking views (show.blade.php and edit.blade.php)
+-   [x] Update root route to use landingPage view
+-   [x] Add direct navigation links for "Tambah Kamar" and "Tambah Pemesanan" in navbar
+-   [ ] Test the CRUD operations
